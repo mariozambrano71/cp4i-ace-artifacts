@@ -24,7 +24,7 @@
           "name" : "body",
           "in" : "body",
           "schema" : {
-            "type" : "boolean"
+            "$ref" : "#/definitions/jgr-in-msg"
           },
           "description" : "The request body for the operation",
           "required" : true
