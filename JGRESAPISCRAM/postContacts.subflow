@@ -27,7 +27,7 @@
       <nodes xmi:type="ComIbmCompute.msgnode:FCMComposite_1" xmi:id="FCMComposite_1_4" location="404,29" computeExpression="esql://routine/#postContacts_Compute.Main">
         <translation xmi:type="utility:ConstantString" string="Compute"/>
       </nodes>
-      <nodes xmi:type="com_ibm_connector_kafka_ComIbmOutput.msgnode:FCMComposite_1" xmi:id="FCMComposite_1_5" location="502,30" connectorName="Kafka" topicName="cp4i-es-demo-topic" bootstrapServers="dummy" clientId="cp4iace-esapi-scram" useClientIdSuffix="true" acks="0" timeout="60" securityProtocol="SASL_SSL" sslProtocol="TLSv1.2" validateMaster="inherit" validateFailureAction="exception" policyUrl="{CP4IESDEMOSCRAM}:es-demo">
+      <nodes xmi:type="com_ibm_connector_kafka_ComIbmOutput.msgnode:FCMComposite_1" xmi:id="FCMComposite_1_5" location="502,30" connectorName="Kafka" topicName="cp4i-ivt-topic" bootstrapServers="dummy" clientId="cp4iace-esapi-scram" useClientIdSuffix="true" acks="0" timeout="60" securityProtocol="SASL_SSL" sslProtocol="TLSv1.2" validateMaster="inherit" validateFailureAction="exception" policyUrl="{CP4IESDEMOSCRAM}:es-demo">
         <translation xmi:type="utility:ConstantString" string="KafkaProducer"/>
       </nodes>
       <nodes xmi:type="ComIbmMSLMapping.msgnode:FCMComposite_1" xmi:id="FCMComposite_1_6" location="227,135" mappingExpression="msl://{default}#postContacts_Mapping">
