@@ -19,7 +19,7 @@
       <nodes xmi:type="ComIbmMSLMapping.msgnode:FCMComposite_1" xmi:id="FCMComposite_1_6" location="597,147" mappingExpression="msl://{default}#ForwardMQMsg_Mapping">
         <translation xmi:type="utility:ConstantString" string="Mapping"/>
       </nodes>
-      <nodes xmi:type="ComIbmMQOutput.msgnode:FCMComposite_1" xmi:id="FCMComposite_1_8" location="803,151" queueName="CP4I.DEMO.REQUEST.Q" connection="CLIENT" destinationMode="list" policyUrl="{CP4iQMGRDEMO}:QMGRDEMO">
+      <nodes xmi:type="ComIbmMQOutput.msgnode:FCMComposite_1" xmi:id="FCMComposite_1_8" location="803,151" queueName="CP4I.DEMO.REQUEST.Q" connection="CLIENT" policyUrl="{CP4iQMGRDEMO}:QMGRDEMO">
         <translation xmi:type="utility:ConstantString" string="MQ Output"/>
       </nodes>
       <nodes xmi:type="com_ibm_connector_kafka_ComIbmOutput.msgnode:FCMComposite_1" xmi:id="FCMComposite_1_10" location="801,255" connectorName="Kafka" topicName="cp4i-es-demo-topic" bootstrapServers="dummy" clientId="cp4iace-mqapi" useClientIdSuffix="true" acks="1" timeout="60" securityProtocol="SASL_SSL" sslProtocol="TLSv1.2" validateMaster="inherit" validateFailureAction="exception" policyUrl="{CP4IESDEMOSCRAM}:es-demo">
