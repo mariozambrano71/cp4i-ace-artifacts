@@ -19,6 +19,19 @@
       <connections xmi:type="eflow:FCMConnection" xmi:id="FCMConnection_2" targetNode="FCMComposite_1_2" sourceNode="FCMComposite_1_3" sourceTerminalName="OutTerminal.out" targetTerminalName="InTerminal.in"/>
     </composition>
     <propertyOrganizer/>
-    <stickyBoard/>
+    <stickyBoard>
+      <stickyNote location="49,186">
+        <body xmi:type="utility:ConstantString" string="MQ/Fix Lenght &#xA;Input (COBOL &#xA;Copybook) &#xA;Input Message"/>
+      </stickyNote>
+      <stickyNote location="303,181">
+        <body xmi:type="utility:ConstantString" string="Transform message&#xA;form Fix Leght to CSV"/>
+      </stickyNote>
+      <stickyNote location="565,191">
+        <body xmi:type="utility:ConstantString" string="MQ/CSV&#xA;Output Message"/>
+      </stickyNote>
+      <stickyNote location="278,20">
+        <body xmi:type="utility:ConstantString" string="Simulate BackEnd System"/>
+      </stickyNote>
+    </stickyBoard>
   </eClassifiers>
 </ecore:EPackage>
