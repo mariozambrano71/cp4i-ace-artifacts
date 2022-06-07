@@ -15,6 +15,16 @@
       <connections xmi:type="eflow:FCMConnection" xmi:id="FCMConnection_1" targetNode="FCMComposite_1_2" sourceNode="FCMComposite_1_1" sourceTerminalName="OutTerminal.out" targetTerminalName="InTerminal.in"/>
     </composition>
     <propertyOrganizer/>
-    <stickyBoard/>
+    <stickyBoard>
+      <stickyNote location="264,56">
+        <body xmi:type="utility:ConstantString" string="Simple flow to demonstrate&#xA;integration with MQ"/>
+      </stickyNote>
+      <stickyNote location="110,210">
+        <body xmi:type="utility:ConstantString" string="Input Message in any format"/>
+      </stickyNote>
+      <stickyNote location="508,217">
+        <body xmi:type="utility:ConstantString" string="Passthrough to &#xA;Output Queue"/>
+      </stickyNote>
+    </stickyBoard>
   </eClassifiers>
 </ecore:EPackage>
