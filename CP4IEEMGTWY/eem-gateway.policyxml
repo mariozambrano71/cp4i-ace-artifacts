@@ -2,7 +2,7 @@
 <policies>
   <policy policyType="Kafka" policyName="eem-gateway" policyTemplate="Kafka">
     <bootstrapServers>${EGW_BOOTSTRAP_SERVER}</bootstrapServers>
-    <securityProtocol>SASL_SSL</securityProtocol>
+    <securityProtocol>PLAINTEXT</securityProtocol>
     <saslMechanism>PLAIN</saslMechanism>
     <sslProtocol>TLSv1.2</sslProtocol>
     <securityIdentity>eemegwSecId</securityIdentity>
