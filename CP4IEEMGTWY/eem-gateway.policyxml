@@ -2,11 +2,11 @@
 <policies>
   <policy policyType="Kafka" policyName="eem-gateway" policyTemplate="Kafka">
     <bootstrapServers>${EGW_BOOTSTRAP_SERVER}</bootstrapServers>
-    <securityProtocol>PLAINTEXT</securityProtocol>
+    <securityProtocol>SASL_SSL</securityProtocol>
     <saslMechanism>PLAIN</saslMechanism>
     <sslProtocol>TLSv1.2</sslProtocol>
     <securityIdentity>eemegwSecId</securityIdentity>
-    <saslConfig></saslConfig>
+    <saslConfig>org.apache.kafka.common.security.plain.PlainLoginModule required;</saslConfig>
     <sslKeystoreLocation></sslKeystoreLocation>
     <sslKeystoreType></sslKeystoreType>
     <sslKeystoreSecurityIdentity></sslKeystoreSecurityIdentity>
